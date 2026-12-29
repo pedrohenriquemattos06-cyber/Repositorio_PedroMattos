@@ -1,6 +1,4 @@
-# Sugestão de post para o LinkedIn
 
----
 
 Uma query que levava segundos passou a responder em milissegundos, e o SQL "novo" retorna exatamente as mesmas linhas. ⚡
 
@@ -30,6 +28,4 @@ Já enfrentou uma query "que sempre foi rápida" e um dia deixou de ser? Conta n
 
 #Oracle #PLSQL #PerformanceTuning #SQL #DBA #EngenhariaDeDados #Python #Docker #BancoDeDados #DataEngineering
 
----
-
-**Dica:** troque a primeira linha pelos seus números reais depois de rodar o benchmark (ex.: "De 2,4 s para 38 ms") e anexe o print da tabela comparativa como imagem do post.
+--
